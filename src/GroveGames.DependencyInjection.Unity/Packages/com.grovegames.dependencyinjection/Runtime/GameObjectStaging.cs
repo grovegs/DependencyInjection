@@ -8,10 +8,13 @@ namespace GroveGames.DependencyInjection.Unity
     {
         private static Transform? s_transform;
 
-        public static Transform Transform => s_transform != null ? s_transform : Create();
-
-        private static Transform Create()
+        public static Transform GetTransform()
         {
+            if (s_transform != null)
+            {
+                return s_transform;
+            }
+
             var gameObject = new GameObject(nameof(GameObjectStaging))
             {
                 hideFlags = HideFlags.HideAndDontSave
