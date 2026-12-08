@@ -48,7 +48,7 @@ namespace GroveGames.DependencyInjection.Unity
             }
 
             var gameObject = new GameObject(typeof(T).Name);
-            gameObject.transform.SetParent(GameObjectStaging.Transform, false);
+            gameObject.transform.SetParent(GameObjectStaging.GetTransform(), false);
             var instance = gameObject.AddComponent<T>();
             Activate(resolver, gameObject, null);
             return instance;
@@ -69,7 +69,7 @@ namespace GroveGames.DependencyInjection.Unity
                 return null!;
             }
 
-            var instance = Object.Instantiate(prefab, GameObjectStaging.Transform, false);
+            var instance = Object.Instantiate(prefab, GameObjectStaging.GetTransform(), false);
             Activate(resolver, instance.gameObject, parent);
             return instance;
         }
@@ -82,7 +82,7 @@ namespace GroveGames.DependencyInjection.Unity
                 return null!;
             }
 
-            var instance = Object.Instantiate(prefab, GameObjectStaging.Transform, false);
+            var instance = Object.Instantiate(prefab, GameObjectStaging.GetTransform(), false);
             Activate(resolver, instance, parent);
             return instance;
         }
