@@ -1,11 +1,14 @@
 using System;
 using System.Collections.Generic;
 
+using Unity.Scripting.LifecycleManagement;
+
 using UnityEngine;
 using UnityEngine.LowLevel;
 
 namespace GroveGames.DependencyInjection.Unity
 {
+    [NoAutoStaticsCleanup]
     internal static class ContainerPlayerLoop
     {
         private struct ContainerInitialization
