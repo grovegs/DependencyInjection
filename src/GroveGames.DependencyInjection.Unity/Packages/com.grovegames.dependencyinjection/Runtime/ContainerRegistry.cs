@@ -1,13 +1,16 @@
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 
+using Unity.Scripting.LifecycleManagement;
+
 using UnityEngine.SceneManagement;
 
 namespace GroveGames.DependencyInjection.Unity
 {
+    [NoAutoStaticsCleanup]
     public static class ContainerRegistry
     {
-        private static readonly Dictionary<int, IContainer?> s_scenes = new();
+        private static readonly Dictionary<SceneHandle, IContainer?> s_scenes = new();
         private static IContainer? s_root;
 
         public static IObjectResolver? Root => s_root;

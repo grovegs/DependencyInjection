@@ -2,11 +2,14 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 
+using Unity.Scripting.LifecycleManagement;
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace GroveGames.DependencyInjection.Unity
 {
+    [NoAutoStaticsCleanup]
     public static class ContainerBootstrapper
     {
         private sealed class SceneState
@@ -32,7 +35,7 @@ namespace GroveGames.DependencyInjection.Unity
             }
         }
 
-        private static readonly Dictionary<int, SceneState> s_scenes = new();
+        private static readonly Dictionary<SceneHandle, SceneState> s_scenes = new();
         private static readonly Dictionary<IContainer, Scene> s_containerScenes = new();
         private static readonly List<SceneState> s_pendingScenes = new();
         private static IContainer? s_root;

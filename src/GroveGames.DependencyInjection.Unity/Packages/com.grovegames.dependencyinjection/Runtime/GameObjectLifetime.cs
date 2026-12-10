@@ -2,12 +2,15 @@ using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 
+using Unity.Scripting.LifecycleManagement;
+
 using UnityEngine;
 
 using Object = UnityEngine.Object;
 
 namespace GroveGames.DependencyInjection.Unity
 {
+    [NoAutoStaticsCleanup]
     internal sealed class GameObjectLifetime : IDisposable
     {
         private const int MinimumPruneCount = 16;

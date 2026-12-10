@@ -1,7 +1,9 @@
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 namespace GroveGames.DependencyInjection.Unity
 {
+    [NoAutoStaticsCleanup]
     public sealed class UnityDependencyInjectionSettings : ScriptableObject, IDependencyInjectionSettings
     {
         public const string ConfigName = "com.grovegames.dependencyinjection.settings";

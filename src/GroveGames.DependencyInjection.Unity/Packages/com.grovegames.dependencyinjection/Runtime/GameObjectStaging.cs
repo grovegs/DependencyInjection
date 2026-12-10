@@ -1,9 +1,11 @@
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 using Object = UnityEngine.Object;
 
 namespace GroveGames.DependencyInjection.Unity
 {
+    [NoAutoStaticsCleanup]
     internal static class GameObjectStaging
     {
         private static Transform? s_transform;
