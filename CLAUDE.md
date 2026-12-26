@@ -19,6 +19,8 @@ dotnet pack -c Release
 - When no official package exists, write polyfills in `Polyfills/` using C# 14 extension members
 - Follow `.editorconfig` naming: `_camelCase` for private fields, `s_camelCase` for static, `IPascalCase` for interfaces
 - Seal implementation classes unless designed for inheritance
+- One top-level type per file, named after the type, in tests and sandboxes too
+- No primary constructors: keep state in private `_camelCase` fields assigned in a normal constructor
 - Interface-first design for public APIs
 - Use readonly for fields that don't change after construction
 - Use ArgumentNullException.ThrowIfNull(), ArgumentOutOfRangeException.ThrowIfGreaterThan(), and ObjectDisposedException.ThrowIf() for validation

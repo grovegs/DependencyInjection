@@ -77,30 +77,3 @@ public class ResolveBenchmark
         return services.BuildServiceProvider();
     }
 }
-
-public sealed class ServiceA
-{
-}
-
-public sealed class ServiceB
-{
-}
-
-public sealed class ServiceC
-{
-}
-
-public sealed class Consumer
-{
-    public Consumer(ServiceA a, ServiceB b, ServiceC c)
-    {
-    }
-}
-
-public interface IFactoryProduct
-{
-}
-
-public sealed class FactoryProduct : IFactoryProduct
-{
-}
