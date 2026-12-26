@@ -7,8 +7,4 @@ namespace GroveGames.DependencyInjection.Unity.Tests
             builder.AddSingleton<TestLoadedSceneService>();
         }
     }
-
-    internal sealed class TestLoadedSceneService
-    {
-    }
 }
