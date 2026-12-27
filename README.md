@@ -4,10 +4,8 @@ A lightweight dependency injection framework for .NET, Unity, and Godot with bui
 
 [![Build Status](https://github.com/grovegs/DependencyInjection/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/DependencyInjection/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/DependencyInjection/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/DependencyInjection/actions/workflows/checks.yml)
-[![Latest Release](https://img.shields.io/github/v/release/grovegs/DependencyInjection)](https://github.com/grovegs/DependencyInjection/releases/latest)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.DependencyInjection)](https://www.nuget.org/packages/GroveGames.DependencyInjection)
-
----
+[![Latest Release](https://img.shields.io/github/v/release/grovegs/DependencyInjection)](https://github.com/grovegs/DependencyInjection/releases/latest)
 
 ## Features
 
@@ -365,8 +363,6 @@ Measured with BenchmarkDotNet on .NET 10 against Microsoft.Extensions.Dependency
 
 These numbers were measured before constructors were source generated; run `sandbox/DotnetBenchmark` for current results. Generated code is plain C#, so the same code runs on IL2CPP and Native AOT, where runtime code generation is not available.
 
----
-
 ## Agent Skills
 
 The package ships an agent skill, `grovegames-dependencyinjection`, with the rules for game code that uses it.
@@ -381,13 +377,9 @@ The package ships an agent skill, `grovegames-dependencyinjection`, with the rul
 dotnet test
 ```
 
----
-
 ## Contributing
 
 Contributions are welcome. Please read the [contribution guide](https://github.com/grovegs/.github/blob/main/CONTRIBUTING.md) first.
-
----
 
 ## License
 

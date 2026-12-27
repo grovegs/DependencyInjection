@@ -26,8 +26,8 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>A lightweight dependency injection framework developed by Grove Games for .NET, Unity and Godot</Description>
-    <PackageTags>dependency-injection;unity;godot;aot</PackageTags>
+    <Description>Lightweight dependency injection in C# for Unity, Godot and .NET, with build-time validation and lifecycle phases.</Description>
+    <PackageTags>dependency-injection;ioc-container;source-generator;unity;godot;gamedev</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
