@@ -167,7 +167,7 @@ Missing registrations and circular dependencies are only known once installers a
 
 ## Unity
 
-There are two installation steps required to use it in Unity.
+There are three installation steps required to use it in Unity.
 
 1. Install `GroveGames.DependencyInjection` from NuGet using [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity). Open Window from NuGet → Manage NuGet Packages, search "GroveGames.DependencyInjection" and press Install.
 
