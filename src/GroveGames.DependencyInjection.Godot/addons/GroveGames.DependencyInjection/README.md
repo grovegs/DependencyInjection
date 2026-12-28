@@ -4,10 +4,8 @@ A lightweight dependency injection framework for .NET, Unity, and Godot with bui
 
 [![Build Status](https://github.com/grovegs/DependencyInjection/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/DependencyInjection/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/DependencyInjection/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/DependencyInjection/actions/workflows/checks.yml)
-[![Latest Release](https://img.shields.io/github/v/release/grovegs/DependencyInjection)](https://github.com/grovegs/DependencyInjection/releases/latest)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.DependencyInjection)](https://www.nuget.org/packages/GroveGames.DependencyInjection)
-
----
+[![Latest Release](https://img.shields.io/github/v/release/grovegs/DependencyInjection)](https://github.com/grovegs/DependencyInjection/releases/latest)
 
 ## Features
 
@@ -169,7 +167,7 @@ Missing registrations and circular dependencies are only known once installers a
 
 ## Unity
 
-There are two installation steps required to use it in Unity.
+There are three installation steps required to use it in Unity.
 
 1. Install `GroveGames.DependencyInjection` from NuGet using [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity). Open Window from NuGet → Manage NuGet Packages, search "GroveGames.DependencyInjection" and press Install.
 
@@ -365,8 +363,6 @@ Measured with BenchmarkDotNet on .NET 10 against Microsoft.Extensions.Dependency
 
 These numbers were measured before constructors were source generated; run `sandbox/DotnetBenchmark` for current results. Generated code is plain C#, so the same code runs on IL2CPP and Native AOT, where runtime code generation is not available.
 
----
-
 ## Agent Skills
 
 The package ships an agent skill, `grovegames-dependencyinjection`, with the rules for game code that uses it.
@@ -375,27 +371,18 @@ The package ships an agent skill, `grovegames-dependencyinjection`, with the rul
 - **Godot:** the addon's `skills` folder.
 - **.NET:** `skills/grovegames-dependencyinjection/SKILL.md` in the NuGet package.
 
-## Testing
-
-Run tests:
+## Development
 
 ```bash
 dotnet test
 ```
 
----
-
 ## Contributing
 
-Contributions are welcome! Please:
-
-1. Fork the repository
-2. Create a feature branch
-3. Write tests for new functionality
-4. Submit a pull request
-
----
+Contributions are welcome. Please read the [contribution guide](https://github.com/grovegs/.github/blob/main/CONTRIBUTING.md) first.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Copyright © Grove Games. GroveGames.DependencyInjection is open source under the [MIT license](LICENSE).
+
+[![Grove Games](https://raw.githubusercontent.com/grovegs/.github/main/images/grove-games.svg)](https://grove.gs)
