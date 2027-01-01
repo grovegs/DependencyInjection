@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DependencyInjection.Generated;
+namespace GroveGames.DependencyInjection.Generated;
 
 internal sealed class GeneratedConstructor
 {

@@ -1,4 +1,4 @@
-﻿using GroveGames.DependencyInjection.Scripting;
+using GroveGames.DependencyInjection.Scripting;
 
 namespace GroveGames.DependencyInjection;
 

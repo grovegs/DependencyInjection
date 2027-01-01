@@ -1,4 +1,4 @@
-﻿using System.Reflection;
+using System.Reflection;
 
 using GroveGames.DependencyInjection.Generated;
 using GroveGames.DependencyInjection.Generator;

@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DependencyInjection;
+namespace GroveGames.DependencyInjection;
 
 public interface IContainer : IObjectResolver, IDisposable, IPreFrameUpdatable, IFrameUpdatable, IPostFrameUpdatable, IPhysicsUpdatable
 {

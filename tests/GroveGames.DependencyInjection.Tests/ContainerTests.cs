@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DependencyInjection.Tests;
+namespace GroveGames.DependencyInjection.Tests;
 
 public sealed class ContainerTests
 {

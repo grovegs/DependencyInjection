@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DependencyInjection.Registration;
+namespace GroveGames.DependencyInjection.Registration;
 
 internal enum Lifetime
 {

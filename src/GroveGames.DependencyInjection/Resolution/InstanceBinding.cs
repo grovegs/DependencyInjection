@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DependencyInjection.Resolution;
+namespace GroveGames.DependencyInjection.Resolution;
 
 internal sealed class InstanceBinding : Binding
 {
