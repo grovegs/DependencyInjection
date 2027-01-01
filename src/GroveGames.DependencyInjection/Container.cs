@@ -1,4 +1,4 @@
-﻿using System.Diagnostics.CodeAnalysis;
+using System.Diagnostics.CodeAnalysis;
 
 using GroveGames.DependencyInjection.Registration;
 using GroveGames.DependencyInjection.Resolution;

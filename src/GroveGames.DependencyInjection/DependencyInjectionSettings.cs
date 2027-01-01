@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DependencyInjection;
+namespace GroveGames.DependencyInjection;
 
 public sealed class DependencyInjectionSettings : IDependencyInjectionSettings
 {

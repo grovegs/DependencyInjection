@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DependencyInjection.Generator;
+namespace GroveGames.DependencyInjection.Generator;
 
 internal enum RegistrationKind
 {
