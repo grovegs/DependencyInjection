@@ -1,6 +1,6 @@
 # GroveGames.DependencyInjection
 
-A lightweight dependency injection framework for .NET, Unity, and Godot with build-time validation and lifecycle phases. Built for games, where startup order and per-frame cost matter.
+Dependency injection that catches wiring mistakes before gameplay starts, with clear lifecycle phases. C# for Unity, Godot and .NET. Built for games, where startup order and per-frame cost matter.
 
 [![Build Status](https://github.com/grovegs/DependencyInjection/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/DependencyInjection/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/DependencyInjection/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/DependencyInjection/actions/workflows/checks.yml)
