@@ -2,7 +2,7 @@
   "name": "com.grovegames.dependencyinjection",
   "version": "0.13.1",
   "displayName": "GroveGames.DependencyInjection",
-  "description": "Lightweight dependency injection with lifecycle phases for .NET, Unity, and Godot",
+  "description": "Lightweight dependency injection in C# for Unity, Godot and .NET, with build-time validation and lifecycle phases.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/DependencyInjection",
   "changelogUrl": "https://github.com/grovegs/DependencyInjection/releases",
